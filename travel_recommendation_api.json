@@ -1,0 +1,22 @@
+{
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora-bora.png",
+      "description": "Famous for its turquoise lagoon, overwater bungalows and calm, crystal-clear water."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "images/copacabana.png",
+      "description": "A lively beach in Rio de Janeiro with golden sand, sunsets and a vibrant atmosphere."
+    },
+    {
+      "id": 3,
+      "name": "Whitehaven Beach, Australia",
+      "imageUrl": "images/whitehaven.png",
+      "description": "Seven kilometres of pure white silica sand and shallow, swirling blue water."
+    }
+  ]
+}
