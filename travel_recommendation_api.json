@@ -1,0 +1,62 @@
+{
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora-bora.png",
+      "description": "Famous for its turquoise lagoon, overwater bungalows and calm, crystal-clear water."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "images/copacabana.png",
+      "description": "A lively beach in Rio de Janeiro with golden sand, sunsets and a vibrant atmosphere."
+    },
+    {
+      "id": 3,
+      "name": "Whitehaven Beach, Australia",
+      "imageUrl": "images/whitehaven.png",
+      "description": "Seven kilometres of pure white silica sand and shallow, swirling blue water."
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "images/angkor-wat.png",
+      "description": "A vast 12th-century temple complex and the largest religious monument in the world."
+    },
+    {
+      "id": 2,
+      "name": "Senso-ji Temple, Japan",
+      "imageUrl": "images/senso-ji.png",
+      "description": "Tokyo's oldest temple, known for its red pagoda and lively Nakamise shopping street."
+    },
+    {
+      "id": 3,
+      "name": "Golden Temple, India",
+      "imageUrl": "images/golden-temple.png",
+      "description": "The holiest Sikh shrine in Amritsar, covered in gold and reflected in a sacred pool."
+    }
+  ],
+  "countries": [
+    {
+      "id": 1,
+      "name": "Japan",
+      "imageUrl": "images/japan.png",
+      "description": "A country of ancient temples, cherry blossoms, Mount Fuji and modern cities."
+    },
+    {
+      "id": 2,
+      "name": "Egypt",
+      "imageUrl": "images/egypt.png",
+      "description": "Home of the Great Pyramids, the Nile River and thousands of years of history."
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "imageUrl": "images/brazil.png",
+      "description": "Known for Rio's Christ the Redeemer, the Amazon rainforest and lively beaches."
+    }
+  ]
+}
