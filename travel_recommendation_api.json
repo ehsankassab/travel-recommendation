@@ -38,5 +38,25 @@
       "imageUrl": "images/golden-temple.png",
       "description": "The holiest Sikh shrine in Amritsar, covered in gold and reflected in a sacred pool."
     }
+  ],
+  "countries": [
+    {
+      "id": 1,
+      "name": "Japan",
+      "imageUrl": "images/japan.png",
+      "description": "A country of ancient temples, cherry blossoms, Mount Fuji and modern cities."
+    },
+    {
+      "id": 2,
+      "name": "Egypt",
+      "imageUrl": "images/egypt.png",
+      "description": "Home of the Great Pyramids, the Nile River and thousands of years of history."
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "imageUrl": "images/brazil.png",
+      "description": "Known for Rio's Christ the Redeemer, the Amazon rainforest and lively beaches."
+    }
   ]
 }

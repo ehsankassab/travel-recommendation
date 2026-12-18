@@ -23,7 +23,7 @@ function matches(keyword, singular, plural) {
 function showResults(items) {
   resultsBox.innerHTML = "";
   if (items.length === 0) {
-    resultsBox.innerHTML = '<p class="no-results">No results found. Try "beach" or "temple".</p>';
+    resultsBox.innerHTML = '<p class="no-results">No results found. Try "beach", "temple" or "country".</p>';
     return;
   }
   items.forEach((item) => {
@@ -48,6 +48,18 @@ function searchDestinations() {
   }
   if (matches(keyword, "temple", "temples")) {
     results = results.concat(travelData.temples);
+  }
+  if (matches(keyword, "country", "countries")) {
+    results = results.concat(travelData.countries);
+  }
+  // also search by place name, e.g. "japan" or "brazil"
+  if (keyword.length >= 3) {
+    const all = [].concat(travelData.countries, travelData.beaches, travelData.temples);
+    all.forEach((item) => {
+      if (item.name.toLowerCase().includes(keyword) && !results.includes(item)) {
+        results.push(item);
+      }
+    });
   }
   showResults(results);
 }
